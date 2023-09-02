@@ -5,3 +5,5 @@ Para a configuração do projeto backend, vai ser preciso ter instalado o VSCode
 [ Spring Boot Tools]( https://spring.io/tools )
 
 [ Java 17 ]( https://www.azul.com/downloads/?package=jdk#zulu )
+
+[ MongoDB ]( https://www.mongodb.com/try/download/community )
