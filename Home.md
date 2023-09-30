@@ -8,7 +8,7 @@ Para a configuração do projeto backend, vai ser preciso ter instalado o VSCode
 
 [ MongoDB ]( https://www.mongodb.com/try/download/community )
 
-### Propriedades do projeto: 
+### Propriedades do projeto
 
 **Arquivo**: application.properties 
 
